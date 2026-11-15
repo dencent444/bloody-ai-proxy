@@ -1,3 +1,4 @@
+[![Telegram](https://img.shields.io/badge/Telegram-Join_Community-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/dencentsociety)
 ![](docs/image.png)
 ![](docs/image_1.png)
 
